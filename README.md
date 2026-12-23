@@ -6,7 +6,7 @@ Adds a Derbi Senda from around 2010 with an 88cc big bore kit to GTA VI story mo
 
 The moped has its own model, textures, two-stroke power curve and engine sound. It is calm at low revs, then the powerband kicks in and the front wheel wants to come up.
 
-## [Download Derbi-Senda-88.zip](https://github.com/Silentbern/derbi-senda-88/raw/main/Derbi-Senda-88.zip)
+## [Download Derbi Senda 88.zip](https://github.com/Silentbern/derbi-senda-88/raw/main/Derbi%20Senda%2088.zip)
 
 ## Requirements
 
